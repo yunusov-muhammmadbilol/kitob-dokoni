@@ -1,0 +1,167 @@
+/* RESET */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* VARIABLES (LIGHT) */
+:root {
+  --bg: #f0f2f5;
+  --card: #ffffff;
+  --text: #111827;
+  --border: #e5e7eb;
+  --accent: #3b82f6;
+}
+
+/* BODY */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: all 0.3s ease;
+}
+
+/* 🌙 DARK MODE */
+body.dark {
+  --bg: #0f172a;
+  --border: #334155;
+}
+
+/* 🔥 HAMMA CONTAINERLARNI MAJBURAN MOSLASH */
+#root,
+.app,
+.layout,
+.container,
+.wrapper,
+.page {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* 🔥 BARCHA DIVLAR (fallback fix) */
+div {
+  color: var(--text);
+}
+
+/* CARD */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+/* BUTTON */
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* INPUT */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  outline: none;
+}
+
+/* 🔥 IMAGE FIX (oq fon chiqmasin) */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* 🔥 SCROLLBAR (pro look) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 10px;
+}
+/* FONT SIZE VARIABLE */
+:root {
+  --font-size: 16px;
+}
+
+/* GLOBAL FONT */
+body {
+  font-size: var(--font-size);
+}
+:root {
+  --font-size: 16px;
+}
+
+body {
+  font-size: var(--font-size);
+}   
+:root {
+  --font-size: 16px;
+}
+
+/* GLOBAL BODY */
+body {
+  font-size: var(--font-size);
+  transition: 0.3s;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #0f172a;
+  color: white;
+}
+
+/* MUHIM: HAMMA ELEMENT MEROS OLADI */
+h1, h2, h3, p, span, button, input {
+  font-size: inherit;
+}
+
+/* CARD */
+.card {
+  font-size: inherit;
+}
+:root {
+  --font-size: 16px;
+}
+
+/* GLOBAL FONT CONTROL */
+body {
+  font-size: var(--font-size);
+  transition: 0.3s;
+}
+
+/* DARK MODE */
+body.dark {
+  background: #0f172a;
+  color: white;
+}
+
+/* TEXT INHERIT (MUHIM) */
+h1, h2, h3, p, span, button, input {
+  font-size: inherit;
+}

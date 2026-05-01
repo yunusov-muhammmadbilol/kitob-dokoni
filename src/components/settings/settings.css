@@ -1,0 +1,51 @@
+.settings-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.settings-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: var(--card, #fff);
+  color: var(--text, #111);
+
+  padding: 15px 18px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+select, input[type="color"] {
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* 🌙 DARK MODE FIX (GLOBAL) */
+body.dark {
+  background: #0f172a;
+  color: white;
+}
+
+body.dark .card {
+  background: #1e293b;
+  color: white;
+}
